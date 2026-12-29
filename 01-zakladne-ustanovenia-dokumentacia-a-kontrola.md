@@ -316,6 +316,11 @@ Osobu, ktorá revíziu vykonáva, určuje § 9 ods. 1 písm. d): je to prevádzk
 
 Príklad: Stavebná firma poverí samostatného elektrotechnika revíziou vŕtačiek a uhlových brúsok; rozsah a interval revízie určí podľa STN 33 1600 a výsledok zaznamená do dokladu, ktorý sa priloží k dokumentácii náradia.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Ssk/151/2023](https://obcan.justice.sk/content/public/item/4fcb0c42-f01c-45e4-984d-06de60e53678) — 25. 9. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Ssk-151-2023.md)
+  > „Aj samotná správa, ku ktorej sú tieto protokoly pripojené, má síce v názve „elektrické spotrebiče, elektrické náradie a prenosné predlžovacie šnúry“, no ako predmet kontroly na jej ďalšej strane sú vymedzené len „elektrické spotrebiče a elektrické prenosné šnúry“. Pojmy elektrické ručné náradie a elektrický spotrebič sa však v § 13a vyhlášky č. 508/2009 Z. z. používajú oddelene a nezamieňajú sa.“
+
 ### § 13b — Kontrola elektrického ručného náradia a kontrola elektrického spotrebiča
 
 **Znenie predpisu:**
