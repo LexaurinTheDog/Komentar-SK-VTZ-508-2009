@@ -18,6 +18,10 @@ Písmeno a) zahŕňa jednak podrobnosti na zaistenie bezpečnosti a ochrany zdra
 
 Pre aplikačnú prax je dôležité, že pojem „vyhradené technické zariadenie“ je kľúčom k celému prísnejšiemu režimu vyhlášky: od neho sa odvíja povinnosť konštrukčnej dokumentácie s odborným stanoviskom (§ 5 ods. 3), evidencia (§ 8 písm. b), úradné skúšky (§ 12), označovanie (§ 14) aj požiadavky na preukazy a osvedčenia obsluhy a opravárov (§ 15 až § 18). Technické zariadenia skupiny C podliehajú len všeobecnejším povinnostiam, najmä kontrole stavu bezpečnosti podľa § 9.
 
+**Vecná pôsobnosť pri súkromnom nájme.** Nájomníčka odvodzovala zodpovednosť za úraz pri používaní plynového sporáka aj z vyhlášky č. 508/2009 Z. z. Okresný súd v okolnostiach tohto súkromného nájmu nepovažoval predpisy o bezpečnosti pri práci za základ zodpovednosti prenajímateľov. Vychádzal aj z vyjadrenia inšpektorátu práce k pôsobnosti § 13 zákona č. 124/2006 Z. z. (body 32, 46 a 47).
+
+*Okresný súd Prešov, rozsudok zo dňa 26. 10. 2016, [29C/238/2013](https://obcan.justice.sk/content/public/item/81ac2409-9186-4ddd-a9c1-e3e92a484c77), ECLI:SK:OSPO:2016:8113226282.13.*
+
 ### § 2
 
 **Znenie predpisu:**
